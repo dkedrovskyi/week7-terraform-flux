@@ -21,7 +21,7 @@ variable "GITHUB_TOKEN" {
 
 variable "FLUX_GITHUB_REPO" {
   type        = string
-  default     = "flux-gitops-week7"
+  default     = "flux-gitops-week8"
   description = "Flux GitOps repository"
 }
 
